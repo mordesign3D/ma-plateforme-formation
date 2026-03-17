@@ -1,0 +1,64 @@
+/* Styles spécifiques à l'espace Admin */
+
+.admin-page {
+    /* Différenciation de couleur pour rappeler qu'on est en mode admin */
+    --bg-primary: #0f0a14;
+    --bg-secondary: #1a1325;
+    --accent-primary: #a855f7;
+    /* Violet plus distinct */
+}
+
+.logo-icon.admin-icon {
+    background: linear-gradient(135deg, #ef4444, #f59e0b);
+    /* Dégradé rouge/orange admin */
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.4);
+}
+
+.admin-header h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.admin-card {
+    border-top: 3px solid rgba(255, 255, 255, 0.1);
+}
+
+.admin-card:hover {
+    border-top-color: var(--accent-primary);
+}
+
+/* Utilitaires spécifiques admin */
+.p-4 {
+    padding: 2rem;
+}
+
+.mb-3 {
+    margin-bottom: 1.5rem;
+}
+
+.admin-input {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border-glass);
+    padding: 12px;
+    border-radius: var(--radius-sm);
+    color: white;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.admin-input:focus {
+    border-color: var(--accent-primary);
+}
+
+select.admin-input {
+    appearance: none;
+    cursor: pointer;
+}
+
+textarea.admin-input {
+    resize: vertical;
+    min-height: 80px;
+}

@@ -1,0 +1,77 @@
+{
+  "user": {
+    "id": 1,
+    "username": "Mortuto",
+    "level": "Niveau 2 • Apprenti",
+    "avatar": "https://ui-avatars.com/api/?name=Mortuto+Dev&background=6366f1&color=fff"
+  },
+  "stats": {
+    "hours_learned": "24h 30m",
+    "lessons_completed": 42,
+    "consecutive_days": 5,
+    "total_xp": 1250,
+    "current_module": {
+      "id": 2,
+      "title": "JavaScript",
+      "progress_percent": 45
+    }
+  },
+  "modules": [
+    {
+      "id": 1,
+      "title": "1. Fondamentaux & HTML/CSS",
+      "desc": "Architecture web, balises sémantiques, flexbox, grid, et Git.",
+      "status": "completed",
+      "progress_percent": 100,
+      "icon": "ph-file-html"
+    },
+    {
+      "id": 2,
+      "title": "2. JavaScript & Client",
+      "desc": "Variables, DOM, événements, asynchrone (fetch), ES6+.",
+      "status": "in-progress",
+      "progress_percent": 45,
+      "icon": "ph-file-js"
+    },
+    {
+      "id": 3,
+      "title": "3. Front-End Frameworks",
+      "desc": "React.js, architecture composants, gestion d'état, routage.",
+      "status": "locked",
+      "progress_percent": 0,
+      "icon": "ph-atom"
+    },
+    {
+      "id": 4,
+      "title": "4. Back-End Server (Node.js)",
+      "desc": "API RESTful, Express, Serveur Web, Authentification JWT.",
+      "status": "locked",
+      "progress_percent": 0,
+      "icon": "ph-hard-drives"
+    },
+    {
+      "id": 5,
+      "title": "5. Bases de Données",
+      "desc": "SQL (PostgreSQL), NoSQL (MongoDB), Modélisation, ORM.",
+      "status": "locked",
+      "progress_percent": 0,
+      "icon": "ph-database"
+    },
+    {
+      "id": 6,
+      "title": "6. Outils & CI/CD",
+      "desc": "Docker, Tests (TDD), Déploiement Cloud (AWS, Vercel).",
+      "status": "locked",
+      "progress_percent": 0,
+      "icon": "ph-terminal-window"
+    },
+    {
+      "id": 7,
+      "title": "7. Soft Skills & Emploi",
+      "desc": "Agilité, Portfolio, Entretiens techniques, Freelancing.",
+      "status": "locked",
+      "progress_percent": 0,
+      "icon": "ph-briefcase"
+    }
+  ]
+}

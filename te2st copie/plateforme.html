@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevMastery - Plateforme de Formation Web</title>
+    <link rel="stylesheet" href="plateforme.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons (pour de belles icônes modernes) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"><i class="ph ph-code"></i></div>
+                <h2>DevMastery</h2>
+            </div>
+
+            <nav class="nav-menu">
+                <p class="nav-title">Menu Principal</p>
+                <a href="#" class="nav-item active">
+                    <i class="ph ph-squares-four"></i>
+                    <span>Tableau de Bord</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-map-trifold"></i>
+                    <span>Mon Parcours</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-folder-notch-open"></i>
+                    <span>Mes Projets</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-certificate"></i>
+                    <span>Certifications</span>
+                </a>
+            </nav>
+
+            <nav class="nav-menu">
+                <p class="nav-title">Communauté</p>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-users"></i>
+                    <span>Forum</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-chat-teardrop-text"></i>
+                    <span>Mentorat</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item">
+                    <i class="ph ph-gear"></i>
+                    <span>Paramètres</span>
+                </a>
+                <a href="#" class="nav-item logout">
+                    <i class="ph ph-sign-out"></i>
+                    <span>Déconnexion</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Rechercher un cours, un projet, une technologie...">
+                </div>
+
+                <div class="user-actions">
+                    <button class="icon-btn theme-toggle tooltip" data-tooltip="Thème Clair/Sombre">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <button class="icon-btn notification-btn">
+                        <i class="ph ph-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Mortuto+Dev&background=6366f1&color=fff"
+                            alt="User Profile" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">Mortuto</span>
+                            <span class="user-level">Niveau 2 • Apprenti</span>
+                        </div>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+
+                <!-- Welcome Banner -->
+                <section class="welcome-banner glass-panel">
+                    <div class="banner-content">
+                        <h1 class="gradient-text">Prêt à coder, Mortuto ?</h1>
+                        <p>Continues sur ta lancée ! Tu es à 45% de maîtriser JavaScript.</p>
+                        <button class="btn btn-primary">
+                            <i class="ph ph-play-circle"></i> Reprendre la leçon
+                        </button>
+                    </div>
+                    <div class="banner-illustration">
+                        <i class="ph-duotone ph-rocket-launch rocket-icon"></i>
+                    </div>
+                </section>
+
+                <!-- Stats Overview -->
+                <section class="stats-grid">
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon purple"><i class="ph ph-clock"></i></div>
+                        <div class="stat-details">
+                            <p class="stat-title">Heures d'apprentissage</p>
+                            <h3 class="stat-value">24h 30m</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon blue"><i class="ph ph-check-circle"></i></div>
+                        <div class="stat-details">
+                            <p class="stat-title">Leçons terminées</p>
+                            <h3 class="stat-value">42</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon pink"><i class="ph ph-fire"></i></div>
+                        <div class="stat-details">
+                            <p class="stat-title">Jours consécutifs</p>
+                            <h3 class="stat-value">5 Jours</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-panel">
+                        <div class="stat-icon green"><i class="ph ph-trophy"></i></div>
+                        <div class="stat-details">
+                            <p class="stat-title">Score Global</p>
+                            <h3 class="stat-value">1,250 XP</h3>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Curriculum Section -->
+                <section class="curriculum-section">
+                    <div class="section-header">
+                        <h2>Parcours Full-Stack Developer</h2>
+                        <a href="#" class="view-all">Voir tout le programme <i class="ph ph-arrow-right"></i></a>
+                    </div>
+
+                    <div class="modules-grid">
+
+                        <!-- Les modules seront générés dynamiquement par plateforme.js à partir de l'API -->
+
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Script de gestion globale des thèmes (chargé avant eventuellement d'autres scripts) -->
+    <script src="theme.js"></script>
+    <script src="plateforme.js"></script>
+</body>
+
+</html>

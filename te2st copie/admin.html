@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Administrateur | DevMastery</title>
+    <!-- On réutilise la charte graphique de base (plateforme.css) et on ajoute le style admin -->
+    <link rel="stylesheet" href="plateforme.css">
+    <link rel="stylesheet" href="admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body class="admin-page">
+    <div class="app-container">
+        <!-- Sidebar Admin -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon admin-icon"><i class="ph ph-shield-check"></i></div>
+                <h2>Admin</h2>
+            </div>
+
+            <nav class="nav-menu">
+                <p class="nav-title">GestionPlateforme</p>
+                <a href="#" class="nav-item active">
+                    <i class="ph ph-users-three"></i>
+                    <span>Utilisateurs</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-books"></i>
+                    <span>Modules & Cours</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="ph ph-chart-line-up"></i>
+                    <span>Statistiques</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item logout" id="admin-logout">
+                    <i class="ph ph-sign-out"></i>
+                    <span>Déconnexion</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content Admin -->
+        <main class="main-content">
+            <header class="top-header admin-header">
+                <div>
+                    <h1>Tableau de Bord Administrateur</h1>
+                    <p class="text-secondary">Bienvenue, <span id="admin-name">Administrateur</span></p>
+                </div>
+                <div class="user-actions">
+                    <button class="icon-btn theme-toggle tooltip" data-tooltip="Thème Clair/Sombre">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                </div>
+            </header>
+
+            <div class="dashboard-content">
+                <!-- Vue rapide des stats admin -->
+                <section class="stats-grid">
+                    <div class="stat-card glass-panel admin-card">
+                        <div class="stat-icon purple"><i class="ph ph-users"></i></div>
+                        <div class="stat-details">
+                            <p class="stat-title">Inscrits</p>
+                            <h3 class="stat-value">1,452</h3>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-panel admin-card">
+                        <div class="stat-icon green"><i class="ph ph-check-square-offset"></i></div>
+                        <div class="stat-details">
+                            <p class="stat-title">Leçons Complétées (Global)</p>
+                            <h3 class="stat-value">8,930</h3>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Gestion des modules (Simplifiée) -->
+                <section class="admin-section">
+                    <div class="section-header">
+                        <h2>Éditeur Rapide des Modules</h2>
+                    </div>
+
+                    <div class="glass-panel p-4 mt-2">
+                        <p class="text-secondary mb-3">Sélectionnez un module pour le modifier (Simulation) :</p>
+
+                        <div class="input-group mb-3">
+                            <label>Module à modifier</label>
+                            <select class="admin-input">
+                                <option>1. Fondamentaux & HTML/CSS</option>
+                                <option>2. JavaScript & Client</option>
+                                <option>3. Front-End Frameworks</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group mb-3">
+                            <label>Titre</label>
+                            <input type="text" class="admin-input" value="2. JavaScript & Client">
+                        </div>
+
+                        <div class="input-group mb-3">
+                            <label>Description Courte</label>
+                            <textarea
+                                class="admin-input">Variables, DOM, événements, asynchrone (fetch), ES6+.</textarea>
+                        </div>
+
+                        <button class="btn btn-primary"><i class="ph ph-floppy-disk"></i> Sauvegarder les
+                            modifications</button>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="theme.js"></script>
+    <script src="admin.js"></script>
+</body>
+
+</html>

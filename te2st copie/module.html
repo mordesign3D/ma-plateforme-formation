@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 2 - JavaScript & Client | DevMastery</title>
+    <link rel="stylesheet" href="plateforme.css">
+    <link rel="stylesheet" href="module.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body class="module-page">
+    <div class="app-container">
+
+        <!-- Sidebar Navigation réduite -->
+        <aside class="sidebar sidebar-collapsed">
+            <div class="logo">
+                <div class="logo-icon"><i class="ph ph-code"></i></div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="plateforme.html" class="nav-item tooltip" data-tooltip="Retour au Dashboard">
+                    <i class="ph ph-arrow-left"></i>
+                </a>
+                <a href="#" class="nav-item active tooltip" data-tooltip="Module actuel">
+                    <i class="ph ph-book-open"></i>
+                </a>
+                <a href="#" class="nav-item tooltip" data-tooltip="Exercices">
+                    <i class="ph ph-code-block"></i>
+                </a>
+                <a href="#" class="nav-item tooltip" data-tooltip="Forum du cours">
+                    <i class="ph ph-users"></i>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header compact">
+                <div class="breadcrumb">
+                    <a href="plateforme.html">Parcours Full-Stack</a>
+                    <i class="ph ph-caret-right"></i>
+                    <span>Module 2 : JavaScript & Programmation Côté Client</span>
+                </div>
+
+                <div class="course-actions">
+                    <button class="icon-btn theme-toggle tooltip" data-tooltip="Thème Clair/Sombre"
+                        style="margin-right: 10px;">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <button class="btn btn-outline small"><i class="ph ph-download-simple"></i> Ressources</button>
+                    <button class="btn btn-primary small">Leçon suivante <i class="ph ph-arrow-right"></i></button>
+                </div>
+            </header>
+
+            <div class="course-layout">
+                <!-- Zone Principale : Vidéo & Contenu -->
+                <div class="course-player-area">
+                    <!-- Simulateur de Lecteur Vidéo -->
+                    <div class="video-container glass-panel">
+                        <div class="video-placeholder">
+                            <i class="ph-fill ph-play-circle play-button"></i>
+                            <p>Introduction à la manipulation du DOM</p>
+                            <span class="video-duration">12:45</span>
+                        </div>
+                        <div class="video-controls">
+                            <i class="ph-fill ph-play"></i>
+                            <div class="timeline">
+                                <div class="timeline-progress" style="width: 45%;"></div>
+                            </div>
+                            <span class="time-text">05:45 / 12:45</span>
+                            <i class="ph ph-speaker-high"></i>
+                            <i class="ph ph-corners-out"></i>
+                        </div>
+                    </div>
+
+                    <!-- Contenu textuel de la leçon -->
+                    <div class="lesson-content glass-panel mt-3">
+                        <div class="lesson-header">
+                            <div>
+                                <h2>2.3 - La manipulation du DOM</h2>
+                                <p class="text-muted">Apprenez à rendre votre page HTML vivante grâce à JavaScript.</p>
+                            </div>
+                            <button class="icon-btn tooltip" data-tooltip="Marquer comme terminé"><i
+                                    class="ph ph-check-circle"></i></button>
+                        </div>
+
+                        <div class="lesson-body text-content">
+                            <h3>Qu'est-ce que le DOM ?</h3>
+                            <p>Le <strong>Document Object Model (DOM)</strong> est une interface de programmation pour
+                                les documents HTML et XML. Il représente la page de manière à ce que les programmes
+                                puissent en modifier la structure, le style et le contenu. Le DOM représente le document
+                                sous la forme de nœuds et d'objets ; les langages de programmation peuvent ainsi
+                                interagir à la page.</p>
+
+                            <div class="info-alert info">
+                                <i class="ph ph-info"></i>
+                                <span>Rappelez-vous : une page web est un document. Ce document peut être affiché soit
+                                    dans la fenêtre du navigateur (le viewport), soit consulté comme source HTML. Mais
+                                    c'est le même document dans les deux cas.</span>
+                            </div>
+
+                            <h3>Sélectionner des éléments</h3>
+                            <p>Pour modifier un élément, il faut d'abord le sélectionner. JavaScript nous offre
+                                plusieurs méthodes :</p>
+                            <pre><code>// Sélection par ID
+const titre = document.getElementById('titre-principal');
+
+// Sélection par classe (retourne une collection)
+const paragraphes = document.getElementsByClassName('texte');
+
+// Le sélecteur moderne le plus polyvalent (QuerySelector)
+const bouton = document.querySelector('.btn-primary'); // Sélectionne le premier élément correspondant
+const tousLesBoutons = document.querySelectorAll('.btn'); // Sélectionne tous les éléments</code></pre>
+
+                            <h3>Exercice Pratique</h3>
+                            <p>Ouvrez la console de votre navigateur (F12) sur cette page, et essayez de sélectionner le
+                                titre de cette leçon en utilisant <code>document.querySelector('h2')</code>.</p>
+                        </div>
+                    </div>
+
+                    <!-- Section Quiz Interactif -->
+                    <section class="lesson-quiz mt-4" id="lesson-quiz-section">
+                        <div class="glass-panel p-4">
+                            <div class="quiz-header">
+                                <div class="quiz-icon"><i class="ph-duotone ph-brain"></i></div>
+                                <div>
+                                    <h3>Validez vos connaissances</h3>
+                                    <p class="text-secondary">Répondez correctement pour marquer cette leçon comme
+                                        terminée.</p>
+                                </div>
+                            </div>
+
+                            <hr class="quiz-divider">
+
+                            <div id="quiz-container">
+                                <h4 class="question-text" id="question-text">Qu'est-ce que le DOM en JavaScript ?</h4>
+
+                                <div class="options-grid" id="options-grid">
+                                    <button class="quiz-option" data-correct="false">Un nouveau langage de
+                                        programmation</button>
+                                    <button class="quiz-option" data-correct="true">Une représentation structurée du
+                                        document HTML</button>
+                                    <button class="quiz-option" data-correct="false">Une base de données intégrée au
+                                        navigateur</button>
+                                    <button class="quiz-option" data-correct="false">Un framework CSS</button>
+                                </div>
+
+                                <div class="quiz-feedback hidden" id="quiz-feedback">
+                                    <!-- Le message de réussite ou d'erreur s'affichera ici -->
+                                </div>
+
+                                <button class="btn btn-primary mt-3 w-100 hidden" id="next-lesson-btn">
+                                    Passer à la leçon suivante <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- Barre Latérale : Sommaire du Module -->
+                <aside class="course-sidebar">
+                    <div class="glass-panel syllabus-panel">
+                        <div class="syllabus-header">
+                            <h3>Contenu du Module 2</h3>
+                            <div class="progress-container small">
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill active-gradient" style="width: 45%;"></div>
+                                </div>
+                                <span class="progress-text">45%</span>
+                            </div>
+                        </div>
+
+                        <div class="syllabus-list">
+                            <!-- Chapitre 1 -->
+                            <div class="chapter completed">
+                                <div class="chapter-title">
+                                    <i class="ph-fill ph-check-circle text-success"></i>
+                                    <h4>1. Les bases (Variables, Fonctions)</h4>
+                                </div>
+                                <ul class="lesson-list">
+                                    <li class="completed"><span>1.1 Introduction au JS</span> <span
+                                            class="time">08:20</span></li>
+                                    <li class="completed"><span>1.2 Let, Const, Var</span> <span
+                                            class="time">15:10</span></li>
+                                    <li class="completed"><span>1.3 Les fonctions fléchées</span> <span
+                                            class="time">12:30</span></li>
+                                </ul>
+                            </div>
+
+                            <!-- Chapitre 2 -->
+                            <div class="chapter active">
+                                <div class="chapter-title">
+                                    <i class="ph-fill ph-play-circle text-primary"></i>
+                                    <h4>2. Le DOM et l'interactivité</h4>
+                                </div>
+                                <ul class="lesson-list">
+                                    <li class="completed"><span>2.1 L'objet Window</span> <span
+                                            class="time">10:05</span></li>
+                                    <li class="completed"><span>2.2 Comprendre l'arbre DOM</span> <span
+                                            class="time">09:45</span></li>
+                                    <li class="active"><span>2.3 Manipulation du DOM</span> <span
+                                            class="time">12:45</span></li>
+                                    <li><i class="ph ph-lock-key"></i> <span>2.4 Les événements
+                                            (addEventListener)</span> <span class="time">18:20</span></li>
+                                    <li><i class="ph ph-lock-key"></i> <span>2.5 Création et suppression
+                                            d'éléments</span> <span class="time">14:15</span></li>
+                                </ul>
+                            </div>
+
+                            <!-- Chapitre 3 -->
+                            <div class="chapter locked">
+                                <div class="chapter-title">
+                                    <i class="ph-fill ph-lock-key text-muted"></i>
+                                    <h4>3. JavaScript Asynchrone</h4>
+                                </div>
+                            </div>
+
+                            <!-- Chapitre 4 -->
+                            <div class="chapter locked">
+                                <div class="chapter-title">
+                                    <i class="ph-fill ph-lock-key text-muted"></i>
+                                    <h4>4. Projet Pratique : To-Do List</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script src="theme.js"></script>
+    <script src="module.js"></script>
+</body>
+
+</html>

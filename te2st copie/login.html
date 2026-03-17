@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion & Inscription | DevMastery</title>
+    <link rel="stylesheet" href="plateforme.css">
+    <link rel="stylesheet" href="login.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body class="login-page">
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="auth-container glass-panel">
+        <div class="auth-box">
+
+            <div class="logo-area">
+                <div class="logo-icon"><i class="ph ph-code"></i></div>
+                <h2>DevMastery</h2>
+            </div>
+
+            <!-- Boutons de switch Connexion/Inscription -->
+            <div class="auth-tabs">
+                <button class="tab-btn active" data-target="login">Connexion</button>
+                <button class="tab-btn" data-target="register">Inscription</button>
+                <div class="tab-slider"></div>
+            </div>
+
+            <!-- Formulaire de Connexion -->
+            <form id="login-form" class="auth-form active">
+                <div class="input-group">
+                    <label for="login-email">Adresse Email</label>
+                    <div class="input-wrapper">
+                        <i class="ph ph-envelope"></i>
+                        <input type="email" id="login-email" placeholder="mortuto@exemple.com" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="login-password">Mot de passe</label>
+                    <div class="input-wrapper">
+                        <i class="ph ph-lock-key"></i>
+                        <input type="password" id="login-password" placeholder="••••••••" required>
+                        <i class="ph ph-eye password-toggle"></i>
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                        Se souvenir de moi
+                    </label>
+                    <a href="#" class="forgot-pwd">Mot de passe oublié ?</a>
+                </div>
+
+                <div class="error-message" id="login-error"></div>
+                <button type="submit" class="btn btn-primary btn-full login-btn">Se connecter <i
+                        class="ph ph-sign-in"></i></button>
+            </form>
+
+            <!-- Formulaire d'Inscription -->
+            <form id="register-form" class="auth-form">
+                <div class="input-group">
+                    <label for="reg-name">Nom d'utilisateur</label>
+                    <div class="input-wrapper">
+                        <i class="ph ph-user"></i>
+                        <input type="text" id="reg-name" placeholder="Mortuto" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-email">Adresse Email</label>
+                    <div class="input-wrapper">
+                        <i class="ph ph-envelope"></i>
+                        <input type="email" id="reg-email" placeholder="mortuto@exemple.com" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="reg-password">Mot de passe</label>
+                    <div class="input-wrapper">
+                        <i class="ph ph-lock-key"></i>
+                        <input type="password" id="reg-password" placeholder="Creez un mot de passe fort" required>
+                        <i class="ph ph-eye password-toggle"></i>
+                    </div>
+                </div>
+
+                <div class="error-message" id="register-error"></div>
+                <button type="submit" class="btn btn-primary btn-full register-btn">Créer mon compte <i
+                        class="ph ph-user-plus"></i></button>
+            </form>
+
+            <div class="social-login">
+                <p>Ou continuer avec</p>
+                <div class="social-btns">
+                    <button class="icon-btn tooltip" data-tooltip="Google"><i class="ph ph-google-logo"></i></button>
+                    <button class="icon-btn tooltip" data-tooltip="GitHub"><i class="ph ph-github-logo"></i></button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script de gestion globale des thèmes (chargé avant eventuellement d'autres scripts) -->
+    <script src="theme.js"></script>
+    <script src="login.js"></script>
+</body>
+
+</html>
